@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🔭 I’m currently building allot
-- 🌱 I’m currently learning reactnative
+- 🔭 Currently building allot
+- 🌱 I’m learning typescript
 - 💬 Ask me about typescript
 - ⚡ Fun fact: Little steps everyday
